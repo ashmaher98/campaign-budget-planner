@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Plan, track and reconcile marketing expenditure in one simple, private dashboard."><title>Campaign Budget Planner</title><link rel="stylesheet" href="style.css"></head>
+<body><header><small>Open marketing tools · v0.1.0</small><h1>Campaign Budget Planner</h1><p>Plan, track and reconcile marketing expenditure in one simple, private dashboard.</p></header>
+<main><section class="panel"><h2>Campaign setup</h2><div class="controls"><label>Campaign name<input id="name" value=""></label><label>Total approved budget<input id="limit" type="number" min="0" step="any"></label><label>Currency<select id="currency"><option>AUD</option><option>USD</option><option>GBP</option><option>EUR</option><option>NZD</option><option>CAD</option></select></label></div></section>
+<section class="stats" id="stats" aria-label="Budget summary"></section>
+<section class="panel"><h2>Budget line items</h2><p class="muted">Enter planned and actual expenditure for each item. Positive variance means under plan.</p>
+<div class="toolbar"><button id="add" class="primary">+ Add item</button><button id="sample">Load example</button><button id="reset">Clear items</button><button id="export">Export CSV</button></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">Expense</th><th scope="col">Category</th><th scope="col">Planned</th><th scope="col">Actual</th><th scope="col">Variance</th><th scope="col">Action</th></tr></thead><tbody id="rows"></tbody></table></div><p class="muted" id="status" role="status"></p></section>
+<section class="panel"><h2>Planned allocation by category</h2><div id="chart"></div></section><footer>Open source · MIT licensed · No account or network connection required. Sample data is fictional. Data stays in this browser unless you export it.</footer></main>
+<script src="metrics.js"></script><script src="app.js"></script></body></html>
